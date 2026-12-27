@@ -1,0 +1,12 @@
+{
+  "name": "check-sandbox",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Guestbook that keeps its entries in Postgres",
+  "scripts": {
+    "test": "node --test 'test/**/*.test.js'"
+  },
+  "dependencies": {
+    "pg": "^8.23.1"
+  }
+}
