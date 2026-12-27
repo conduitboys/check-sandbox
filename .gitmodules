@@ -1,0 +1,3 @@
+[submodule "vendor/check-shared"]
+	path = vendor/check-shared
+	url = git@github.com:conduitboys/check-shared.git
